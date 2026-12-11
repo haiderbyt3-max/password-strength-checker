@@ -88,7 +88,7 @@ This project is developed for educational purposes only. It provides a basic pas
 
 **Haider Ali**
 
-GitHub: [Your GitHub Profile](https://github.com/)
+GitHub: https://github.com/haiderbyt3-max
 
 ---
 
